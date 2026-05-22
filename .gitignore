@@ -1,25 +1,22 @@
-# Python
+# Byte-compiled / cache
 __pycache__/
-*.pyc
-*.pyo
-*.pyd
+*.py[cod]
+*$py.class
 
-# PyInstaller build artifacts
+# Distribution / packaging
 build/
 dist/
+*.egg-info/
 *.spec
 
-# Generated PDFs / sample test data
-output.pdf
-*.tmp.pdf
+# Virtual environments
+.venv/
+venv/
+env/
 
-# Local-only project notes (not part of the public repo)
-CLAUDE.md
-kurallar.md
-
-# Editors / OS
+# Editor / OS
 .vscode/
 .idea/
+*.swp
 .DS_Store
 Thumbs.db
-*.swp
