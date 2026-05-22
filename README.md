@@ -8,8 +8,6 @@ landscape, set page margins and cell spacing, drag your images in, and
 hit **Create PDF**. A live preview shows the exact layout before you
 export.
 
-![A4 Photo PDF](docs/screenshot.png)
-
 ## Features
 
 - **Grid layouts** — 1×2, 2×1, 2×2, 2×3, 3×2, 2×4, 4×2, 3×3
@@ -47,16 +45,13 @@ python -m pip install -r requirements.txt
 python app.py
 ```
 
-### Build a standalone executable
-
-PyInstaller bundles everything into one `.exe`. Just run:
+If you want to produce your own standalone `.exe`, use
+[PyInstaller](https://pyinstaller.org/) — bundling Tk + tkinterdnd2 takes
+one command:
 
 ```bat
-build.bat
+pyinstaller --onefile --windowed --name A4PhotoPDF --collect-all tkinterdnd2 app.py
 ```
-
-The result lands in `dist\A4PhotoPDF.exe` — a single file you can hand to
-anyone.
 
 ## Project layout
 
@@ -65,7 +60,6 @@ anyone.
 ├── app.py            # Tkinter GUI
 ├── pdf_builder.py    # Image-to-PDF core (also runnable on its own)
 ├── i18n.py           # UI translations (en, tr)
-├── build.bat         # Windows build script
 ├── requirements.txt  # Python dependencies
 └── README.md
 ```
